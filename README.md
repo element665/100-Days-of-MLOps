@@ -18,9 +18,9 @@ This challenge focuses on:
 
 ## 📈 Progress
 
-█████████░ 91%
+█████████░ 92%
 
-Day 91 / 100
+Day 92 / 100
 
 ---
 
@@ -269,7 +269,7 @@ Currently working on:
 | 89  | Parallel Model Training with Argo withParam Fan-Out                    | ✅     | [View](<days/Day 89 - Parallel Model Training with Argo withParam Fan-Out.md>) |
 | 90  | Automated Retraining with Argo CronWorkflow                            | ✅     | [View](<days/Day 90 - Automated Retraining with Argo CronWorkflow.md>) |
 | 91  | Production ML Pipeline: Argo Workflows + MLflow on Kubernetes          | ✅     | [View](<days/Day 91 - Production ML Pipeline Argo Workflows + MLflow on Kubernetes.md>) |
-| 92  | Deploy an ML Model on Kubernetes                                       | ⬜     | Coming Soon |
+| 92  | Fix a Service targetPort Mismatch on a Kubernetes Deployment           | ✅     | [View](<days/Day 92 - Fix a Service targetPort Mismatch on a Kubernetes Deployment.md>) |
 | 93  | Configure HPA for ML Serving Deployment                                | ⬜     | Coming Soon |
 | 94  | Deploy a Model with KServe InferenceService                            | ⬜     | Coming Soon |
 | 95  | Kubeflow Pipelines - Install and Run a Basic KFP Pipeline              | ⬜     | Coming Soon |
