@@ -18,9 +18,9 @@ This challenge focuses on:
 
 ## 📈 Progress
 
-█████████░ 94%
+█████████░ 95%
 
-Day 94 / 100
+Day 95 / 100
 
 ---
 
@@ -272,7 +272,7 @@ Currently working on:
 | 92  | Fix a Service targetPort Mismatch on a Kubernetes Deployment           | ✅     | [View](<days/Day 92 - Fix a Service targetPort Mismatch on a Kubernetes Deployment.md>) |
 | 93  | Fix a Broken HorizontalPodAutoscaler scaleTargetRef                    | ✅     | [View](<days/Day 93 - Fix a Broken HorizontalPodAutoscaler scaleTargetRef.md>) |
 | 94  | Fix a Broken KServe InferenceService storageUri                        | ✅     | [View](<days/Day 94 - Fix a Broken KServe InferenceService storageUri.md>) |
-| 95  | Kubeflow Pipelines - Install and Run a Basic KFP Pipeline              | ⬜     | Coming Soon |
+| 95  | Complete a Kubeflow Pipeline and Run It via the KFP UI.                | ✅     | [View](<days/Day 95 - Complete a Kubeflow Pipeline and Run It via the KFP UI.md>) |
 | 96  | GitOps Model Deployment with ArgoCD                                    | ⬜     | Coming Soon |
 | 97  | Capstone (1/4): End-to-End ML System - Train, Register, Serve          | ⬜     | Coming Soon |
 | 98  | Capstone (2/4): Monitoring and Automated Retraining                    | ⬜     | Coming Soon |
