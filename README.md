@@ -18,9 +18,9 @@ This challenge focuses on:
 
 ## 📈 Progress
 
-█████████░ 95%
+█████████░ 96%
 
-Day 95 / 100
+Day 96 / 100
 
 ---
 
@@ -273,7 +273,7 @@ Currently working on:
 | 93  | Fix a Broken HorizontalPodAutoscaler scaleTargetRef                    | ✅     | [View](<days/Day 93 - Fix a Broken HorizontalPodAutoscaler scaleTargetRef.md>) |
 | 94  | Fix a Broken KServe InferenceService storageUri                        | ✅     | [View](<days/Day 94 - Fix a Broken KServe InferenceService storageUri.md>) |
 | 95  | Complete a Kubeflow Pipeline and Run It via the KFP UI.                | ✅     | [View](<days/Day 95 - Complete a Kubeflow Pipeline and Run It via the KFP UI.md>) |
-| 96  | GitOps Model Deployment with ArgoCD                                    | ⬜     | Coming Soon |
+| 96  | Deploy a GitOps Application via the ArgoCD NEW APP Form                | ✅     | [View](<days/Day 96 - Deploy a GitOps Application via the ArgoCD NEW APP Form.md>) |
 | 97  | Capstone (1/4): End-to-End ML System - Train, Register, Serve          | ⬜     | Coming Soon |
 | 98  | Capstone (2/4): Monitoring and Automated Retraining                    | ⬜     | Coming Soon |
 | 99  | Capstone (3/4): Orchestrate the Full MLOps Loop with Argo Workflows    | ⬜     | Coming Soon |
