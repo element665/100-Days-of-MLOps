@@ -18,9 +18,9 @@ This challenge focuses on:
 
 ## 📈 Progress
 
-█████████░ 97%
+█████████░ 98%
 
-Day 97 / 100
+Day 98 / 100
 
 ---
 
@@ -275,7 +275,7 @@ Currently working on:
 | 95  | Complete a Kubeflow Pipeline and Run It via the KFP UI.                | ✅     | [View](<days/Day 95 - Complete a Kubeflow Pipeline and Run It via the KFP UI.md>) |
 | 96  | Deploy a GitOps Application via the ArgoCD NEW APP Form                | ✅     | [View](<days/Day 96 - Deploy a GitOps Application via the ArgoCD NEW APP Form.md>) |
 | 97  | Capstone (1/4): End-to-End ML System - Train, Register, Serve          | ✅     | [View](<days/Day 97 - Capstone (1 of 4) End-to-End MLOPs System — Train, Register, Serve.md>) |
-| 98  | Capstone (2/4): Monitoring and Automated Retraining                    | ⬜     | Coming Soon |
+| 98  | Capstone (2/4): Monitoring and Automated Retraining                    | ✅     | [View](<days/Day 98 - Capstone (2 of 4) Monitoring and Automated Retraining.md>) |
 | 99  | Capstone (3/4): Orchestrate the Full MLOps Loop with Argo Workflows    | ⬜     | Coming Soon |
 | 100 | Capstone (4/4): Close the Loop with Prometheus + Grafana Observability | ⬜     | Coming Soon |
 
