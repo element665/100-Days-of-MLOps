@@ -18,9 +18,9 @@ This challenge focuses on:
 
 ## 📈 Progress
 
-█████████░ 98%
+█████████░ 99%
 
-Day 98 / 100
+Day 99 / 100
 
 ---
 
@@ -276,7 +276,7 @@ Currently working on:
 | 96  | Deploy a GitOps Application via the ArgoCD NEW APP Form                | ✅     | [View](<days/Day 96 - Deploy a GitOps Application via the ArgoCD NEW APP Form.md>) |
 | 97  | Capstone (1/4): End-to-End ML System - Train, Register, Serve          | ✅     | [View](<days/Day 97 - Capstone (1 of 4) End-to-End MLOPs System — Train, Register, Serve.md>) |
 | 98  | Capstone (2/4): Monitoring and Automated Retraining                    | ✅     | [View](<days/Day 98 - Capstone (2 of 4) Monitoring and Automated Retraining.md>) |
-| 99  | Capstone (3/4): Orchestrate the Full MLOps Loop with Argo Workflows    | ⬜     | Coming Soon |
+| 99  | Capstone (3/4): GitOps Continuous Deployment with ArgoCD               | ✅     | [View](<days/Day 99 - Capstone (3 of 4) GitOps Continuous Deployment with ArgoCD.md>) |
 | 100 | Capstone (4/4): Close the Loop with Prometheus + Grafana Observability | ⬜     | Coming Soon |
 
 ---
